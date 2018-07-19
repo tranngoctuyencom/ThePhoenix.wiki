@@ -41,4 +41,4 @@ Biệt thự sinh thái Đan Phượng - The Phoenix Garden (Vườn Phượng H
 + Cách rạp chiếu phim Beta Cineplex 2km.
 Để được tư vấn và đi xem dự án quý khách vui lòng LH tới phòng KD chủ đầu tư.
 - Trưởng phòng KD: 0909 61 3696 ( Mr.Ngọc Tuyền)
-Chi tiết thông tin mời quý khách tham khảo tại địa chỉ: [http://tranngoctuyen.com/bietthuthephoenixgarden.html](dự án The Phoenix Garden)
+Chi tiết thông tin mời quý khách tham khảo tại địa chỉ: [dự án The Phoenix Garden](http://tranngoctuyen.com/bietthuthephoenixgarden.html)
