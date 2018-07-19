@@ -11,7 +11,7 @@ Biệt thự sinh thái Đan Phượng - The Phoenix Garden (Vườn Phượng H
 - Tặng 3 chỉ vàng tương đương 10tr tiền mặt cho khách hàng đặt cọc mua nhà trong ngày mở bán.
 - Tặng phiếu bốc thăm trúng thưởng xe Mazda 3 và Iphone X trong lễ mở bán.
 
-![](https://1.bp.blogspot.com/-IE7NN2iR0AE/WyDHR78ycUI/AAAAAAAAD4M/0YPGqSyRrMElyXqjKgFraIPGWRMjIevdACLcBGAs/s640/anh%2Bthuc%2Bte%2Bthe%2Bphoenix.jpg)
+![](https://4.bp.blogspot.com/--oE4wyQ1Zto/W1Aip8FNP0I/AAAAAAAAEEs/hRE7wC3VrJELOojo8w3B7tEZMYx7UhWXQCLcBGAs/s1600/the-phoenix-garden-view.jpg)
 + Diện tích các căn BT: 200m2 - 400m2.
 + Giá bán từ 5 tỷ/căn gồm nhà xây 3 tầng.
 + Thiết kế nhà: Xây thô và hoàn thiện ngoài 3,5 tầng với phong các hiện đại.
